@@ -10,4 +10,4 @@ Explore MindSpore-powered courses and application examples designed for OrangePi
 ## Developer Docs
 
 - [Developer FAQ](https://github.com/mindspore-lab/orange-pi-mindspore/wiki/Developer-FAQ)
-- [Set-Up-Development-Environment](https://github.com/mindspore-lab/orange-pi-mindspore/wiki/Set-Up-Development-Environment)
+- [Set-Up-Development-Environment](https://www.mindspore.cn/tutorials/zh-CN/master/orange_pi/environment_setup.html)
